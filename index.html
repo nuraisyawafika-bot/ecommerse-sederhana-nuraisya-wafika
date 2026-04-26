@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroTech - Pusat Elektronik Terlengkap</title>
+    <style>
+        /* Global Styles */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: #333; background-color: #f9f9f9; }
+        
+        /* Header & Nav */
+        header { background: #1a1a1a; color: #fff; padding: 1rem 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+        #logo { font-size: 1.5rem; font-weight: bold; color: #00d4ff; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-size: 0.9rem; transition: 0.3s; }
+        nav a:hover { color: #00d4ff; }
+        
+        /* Hero Section */
+        .hero { 
+            background: #2c3e50; padding: 100px 20px; text-align: center; 
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1200');
+            background-size: cover; background-position: center; color: white;
+        }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.9; }
+        .hero button { padding: 12px 30px; font-size: 1rem; background: #00d4ff; color: #1a1a1a; border: none; cursor: pointer; border-radius: 5px; font-weight: bold; transition: 0.3s; }
+        .hero button:hover { background: #fff; color: #1a1a1a; }
+
+        /* Product Section */
+        .products { padding: 4rem 8%; background: #fff; }
+        .products h2 { text-align: center; margin-bottom: 40px; font-size: 2rem; position: relative; color: #1a1a1a; }
+        .products h2::after { content: ''; width: 50px; height: 3px; background: #00d4ff; position: absolute; bottom: -10px; left: 50%; transform: translateX(-50%); }
+        
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .product-card { background: white; border: 1px solid #eee; padding: 20px; border-radius: 12px; transition: transform 0.3s, box-shadow 0.3s; text-align: center; display: flex; flex-direction: column; justify-content: space-between;}
+        .product-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; height: 200px; object-fit: contain; margin-bottom: 15px; border-radius: 8px; }
+        .product-card h3 { font-size: 1.1rem; margin: 10px 0; color: #1a1a1a; }
+        .price { color: #2c3e50; font-size: 1.2rem; font-weight: bold; display: block; margin-bottom: 15px; }
+        .btn-add { background: #1a1a1a; color: white; border: none; padding: 10px 15px; cursor: pointer; width: 100%; border-radius: 6px; transition: 0.3s; font-weight: bold; }
+        .btn-add:hover { background: #00d4ff; color: #1a1a1a; }
+
+        /* Footer */
+        footer { background: #1a1a1a; color: #aaa; text-align: center; padding: 40px 20px; margin-top: 40px; }
+        footer strong { color: #fff; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div id="logo">ElectroTech</div>
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#produk">Produk</a>
+            <a href="#">Kategori</a>
+            <a href="#">Keranjang</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Level Up Teknologi Kamu</h1>
+            <p>Dapatkan perangkat elektronik terbaru dengan garansi resmi dan harga terbaik.</p>
+            <button type="button">Lihat Promo Hari Ini</button>
+        </section>
+
+        <section id="produk" class="products">
+            <h2>Gadget Unggulan</h2>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400" alt="Laptop Ultra Slim Pro 14 Inch">
+                    <h3>Laptop Ultra Slim Pro 14"</h3>
+                    <p class="price">Rp 15.500.000</p>
+                    <button class="btn-add">Tambah ke Keranjang</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=400" alt="Smartphone Nexus Z1 Max">
+                    <h3>Smartphone Nexus Z1 Max</h3>
+                    <p class="price">Rp 12.999.000</p>
+                    <button class="btn-add">Tambah ke Keranjang</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Headphone Wireless Noise Cancelling ANC">
+                    <h3>Wireless Headphones ANC</h3>
+                    <p class="price">Rp 3.250.000</p>
+                    <button class="btn-add">Tambah ke Keranjang</button>
+                </article>
+
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?w=400" alt="Smartwatch Sport Series X">
+                    <h3>Smartwatch Sport Series X</h3>
+                    <p class="price">Rp 2.100.000</p>
+                    <button class="btn-add">Tambah ke Keranjang</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p><strong>Kontak Kami</strong><br>Email: support@electrotech.com | WhatsApp: +62 811 999 888</p>
+        <p>&copy; 2026 ElectroTech. Seluruh Hak Cipta Dilindungi.</p>
+    </footer>
+
+</body>
+</html>
